@@ -1,0 +1,105 @@
+| English      | Tamil        |
+| ------------ | ------------ |
+| Git          | அறிவிலி          |
+| repository   | களஞ்சியம்   |
+| commit       | உறுதிமொழி       |
+| branch       | கிளை       |
+| clone        | நகலி        |
+| merge        | இணை        |
+| remote       | தொலைநிலை       |
+| working tree | பணி மரம் |
+| staging area | மேடைப் பகுதி |
+| snapshot     | நிழற்படம்     |
+
+| English         | Tamil             |
+| --------------- | ----------------- |
+| Database        | தரவுத்தளம்        |
+| Directory       | அடைவு             |
+| File            | கோப்பு            |
+| Filesystem      | கோப்பு முறைமை     |
+| Object          | பொருள்            |
+| Reference (ref) | குறிப்பு          |
+| Pointer         | சுட்டி            |
+| SHA-1 Hash      | SHA-1 குறிமதிப்பு |
+| Hash            | குறிமதிப்பு       |
+| Compress        | சுருக்கு          |
+| Decompress      | விரிவாக்கு        |
+| Binary          | இருமம்            |
+| Text File       | உரைக் கோப்பு      |
+| Configuration   | உள்ளமைவு          |
+| Configure       | உள்ளமை            |
+| Initialize      | துவக்குக          |
+| Index           | குறியீடு          |
+| Ignore          | புறக்கணி          |
+| Track           | கண்காணி           |
+| Untracked       | கண்காணிக்கப்படாத  |
+| Tracked         | கண்காணிக்கப்படும் |
+| Modified        | மாற்றப்பட்டது     |
+| Deleted         | நீக்கப்பட்டது     |
+| Renamed         | மறுபெயரிடப்பட்டது |
+
+| Computer Science | Tamil                                          |
+| ---------------- | ---------------------------------------------- |
+| Database         | தரவுத்தளம்                                     |
+| Filesystem       | கோப்பு முறைமை                                  |
+| Directory        | அடைவு                                          |
+| Configuration    | உள்ளமைவு                                       |
+| Network          | வலையமைப்பு                                     |
+| Server           | சேவையகம்                                       |
+| Client           | வாடி *(or "பயனர் நிரல்" depending on context)* |
+| English         | Tamil                     |
+| --------------- | ------------------------- |
+| Package         | தொகுப்பு                  |
+| Package Manager | தொகுப்பு மேலாண்மைக் கருவி |
+| Distribution    | வழங்கல்                   |
+| Installation    | நிறுவுதல்                 |
+| Install         | நிறுவு                    |
+| Download        | பதிவிறக்கு                |
+| Source Code     | மூலக் குறிமுறை            |
+| Build           | உருவாக்கு                 |
+| Version         | பதிப்பு                   |
+| Compatible      | இணக்கமான                  |
+| Official        | அதிகாரப்பூர்வ             |
+
+| English    | Tamil             |
+| ---------- | ----------------- |
+| Alias      | **மாற்றுப்பெயர்** |
+| Subcommand | **துணைக் கட்டளை** |
+| English      | Tamil         |
+| ------------ | ------------- |
+| Git          | அறிவிலி       |
+| Repository   | களஞ்சியம்     |
+| Commit       | உறுதிமொழி     |
+| Branch       | கிளை          |
+| Clone        | நகலி          |
+| Merge        | இணை           |
+| HEAD         | தலை           |
+| Rebase       | மறுதளம்       |
+| Working Tree | பணி மரம்      |
+| Staging Area | மேடைப் பகுதி  |
+| Snapshot     | நிழற்படம்     |
+| Alias        | மாற்றுப்பெயர் |
+| Database     | தரவுத்தளம்    |
+| Filesystem   | கோப்பு முறைமை |
+| English         | Tamil                                                 |
+| --------------- | ----------------------------------------------------- |
+| Undo            | **செயல்தவிர்த்தல்**                                   |
+| Amend           | **மாற்றுதல் / மேம்படுத்துதல்** (depending on context) |
+| Unstage         | **மேடைப் பகுதியிலிருந்து அகற்றுதல்**                  |
+| Discard changes | **மாற்றங்களைக் கைவிடுதல்**                            |
+| Restore         | **மீட்டெடுத்தல்**                                     |
+| Working Tree    | **பணி மரம்**                                          |
+| Command       | Reads from               | Writes to                 |
+| ------------- | ------------------------ | ------------------------- |
+| `git add`     | பணி மரம்                 | மேடைப் பகுதி              |
+| `git commit`  | மேடைப் பகுதி             | களஞ்சியம்                 |
+| `git restore` | களஞ்சியம் / மேடைப் பகுதி | பணி மரம்                  |
+| `git rm`      | பணி மரம்                 | மேடைப் பகுதி              |
+| `git diff`    | Two states               | Displays differences only |
+
+| English          | Tamil              |
+| ---------------- | ------------------ |
+| String           | **சரம்**           |
+| Character string | **எழுத்துச் சரம்** |
+| Empty string     | **வெற்றுச் சரம்**  |
+| Search string    | **தேடல் சரம்**     |
